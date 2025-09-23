@@ -63,5 +63,3 @@ I'm always open to discussing new ventures, collaborations, or AI consulting.
 - **Email:** [michael@whale.co.il](mailto:michael@whale.co.il)
 - **LinkedIn:** [linkedin.com/in/michael-romm](https://www.linkedin.com/in/michael-romm/)
 - **GitHub:** [github.com/MichaelRommm](https://github.com/MichaelRommm)
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/michael-romm/) [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/MichaelRommm)
