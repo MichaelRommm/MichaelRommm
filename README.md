@@ -1,5 +1,5 @@
 # Michael Romm
-### Founder & CEO of [WhaleBiz](https://whale.co.il) - the autonomous sales system for businesses
+### Founder & CEO of [WhaleBiz](https://whale.co.il/go/bio-gh) - the autonomous sales system for businesses
 
 I build **WhaleBiz**, an Israeli AI startup (formerly Whale Group): one system that attracts customers,
 answers and sells, and shows what worked.
