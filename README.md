@@ -1,65 +1,45 @@
 # Michael Romm
-### Co-founder at Whale Group | Building AI Solutions with a Data-Driven Foundation
+### Co-founder of [WhaleBiz](https://whale.co.il) - the autonomous sales system for businesses
 
-Hi, I'm Michael! I'm the co-founder of [Whale Group](https://www.whale.co.il/), where we develop AI solutions like WhatsApp bots, website chatbots, and custom CRM integrations to help businesses automate sales, lead generation, and customer support.
+Hi, I'm Michael. I co-founded **WhaleBiz** (formerly Whale Group), an Israeli AI startup building one
+system that attracts customers, answers and sells, and shows what worked:
 
-My path merges an entrepreneurial background with deep technical expertise. I started by co-founding a successful catering business, where I first leveraged data for growth. To deepen my technical skills, I transitioned into high-stakes data analyst roles for the Tel Aviv Municipality and the Ministry of Defense.
+- **Attract** - AI creates content and publishes it on every network, and runs ad campaigns. The business approves.
+- **Answer and sell** - AI agents on WhatsApp, the website, Instagram, Facebook and Telegram answer in any language,
+  qualify leads, book appointments and take payments, 24/7, and hand off to a person when needed.
+- **CRM and analytics** - a CRM built for AI agents: every customer, conversation and post in one place,
+  and where each customer came from.
 
-Now, at Whale Group, I combine this experience to build creative digital strategies grounded in rigorous data analysis.
-
----
-
-### 🚀 What I'm Currently Working On
-
-At **Whale Group**, my focus is on:
-- **Leading the development** of AI-powered solutions for business automation.
-- **Building custom WhatsApp bots** and website chatbots to enhance customer interaction.
-- **Integrating AI with CRM systems** (like Pipedrive, HubSpot, etc.) to streamline sales and support workflows.
-- **Consulting with businesses** on how to leverage AI for growth and scalability.
+My path joins business and data: I co-founded a catering company, then worked as a data analyst
+for the Tel Aviv-Yafo Municipality and on a Ministry of Defense project, and now build WhaleBiz on that foundation.
 
 ---
 
-### 🛠️ Skills & Technologies
+### What I work on now
+- Product and go-to-market of the WhaleBiz autonomous sales system (focus niche: private clinics).
+- AI agents on official APIs (WhatsApp Business Platform via Meta), with our own CRM underneath.
+- An AI content engine: one source becomes articles, posts, carousels and video in Hebrew, English and Russian.
+- Data: analytics from Google, Meta, Search Console and our CRM in one hub, so decisions come from numbers.
 
-My skill set bridges the gap between technology and business strategy.
-
-- **AI & Development:**
-  - `Python` `AI Chatbots` `CRM/API Integration`
-
-- **Data Analysis & BI:**
-  - `SQL` `ETL Processes` `Data Validation` `Microsoft Power BI` `Advanced Excel` `SAP ERP`
-
-- **Business & Strategy:**
-  - `Entrepreneurship` `Product Management` `Business Development` `Digital Marketing` `Business Strategy` `Start-up Leadership`
+### Stack I build with
+`Next.js` `React` `Cloudflare Workers` `D1` `R2` `AWS` `Python` `SQL` `Power BI` `Claude Code` `AI agents` `WhatsApp Business Platform` `CRM/API integrations`
 
 ---
 
-### 👣 My Journey
+### Journey
+1. **Co-founder** | **WhaleBiz** (formerly Whale Group) | 2024 - present
+2. **Data Analyst** | **NGsoft** (Ministry of Defense project) | 2024 - 2025 - data validation and reconciliation, SQL, Python, ETL, SAP
+3. **Data Analyst** | **Tel Aviv-Yafo Municipality** | 2023 - 2024 - SQL and Power BI for business compliance and municipal data
+4. **Co-founder** | **Finger Food Israel** | 2020 - 2023 - built and scaled a catering business with data-driven marketing and operations
 
-1.  **Co-Founder** | **Whale Group - AI solutions for business** (2024 - Present)
-    -   Leading a tech venture focused on creating practical AI tools for businesses.
-
-2.  **Data Analyst** | **NGsoft (Ministry of Defense Project)** (2024 - 2025)
-    -   Performed complex data validation and reconciliation analysis. Honed skills in SQL, Python, ETL, and SAP.
-
-3.  **Data Analyst** | **Tel Aviv Yafo Municipality** (2023 - 2024)
-    -   Used SQL and Power BI to oversee business compliance and analyze municipal data.
-
-4.  **Co-Founder** | **Finger Food Israel** (2020 - 2023)
-    -   Co-founded and scaled a successful catering business, using data-driven marketing and operational strategies from the ground up.
+### Certificates
+- [Google Data Analytics Professional Certificate (Coursera)](https://coursera.org/share/c8f4a7b6bd4f79b24ffd2a20ae0e15fc)
+- [Data Analyst Expert Certificate (John Bryce College, Tel Aviv)](https://drive.google.com/file/d/1m9RrxmZIZCpNQmKJLV2_WijgYgKDMdwT/view?usp=sharing)
 
 ---
 
-### 🎓 Education & Certificates
-- [**Google Data Analytics Professional Certificate** (Coursera)](https://coursera.org/share/c8f4a7b6bd4f79b24ffd2a20ae0e15fc)
-- [**Data Analyst Expert Certificate** (John Bryce College, Tel-Aviv)](https://drive.google.com/file/d/1m9RrxmZIZCpNQmKJLV2_WijgYgKDMdwT/view?usp=sharing)
-
----
-
-### 📫 Connect with Me
-
-I'm always open to discussing new ventures, collaborations, or AI consulting.
-
-- **Email:** [michael@whale.co.il](mailto:michael@whale.co.il)
-- **LinkedIn:** [linkedin.com/in/michael-romm](https://www.linkedin.com/in/michael-romm/)
-- **GitHub:** [github.com/MichaelRommm](https://github.com/MichaelRommm)
+### Links
+- Website: [whale.co.il](https://whale.co.il) - [Blog](https://whale.co.il/blog) - [Free business check-up](https://whale.co.il/en/checkup)
+- LinkedIn: [Michael](https://www.linkedin.com/in/michael-romm/) - [WhaleBiz](https://www.linkedin.com/company/whalebiz-ai)
+- YouTube: [@WhaleBiz-ai](https://www.youtube.com/@WhaleBiz-ai) - Instagram: [@whalebiz.ai](https://www.instagram.com/whalebiz.ai)
+- Email: [michael@whale.co.il](mailto:michael@whale.co.il)
