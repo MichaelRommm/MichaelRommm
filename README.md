@@ -1,5 +1,5 @@
 # Michael Romm
-### Founder & CEO of [WhaleBiz](https://whale.co.il/go/bio-gh) - the autonomous sales system for businesses
+### Co-Founder & CEO of [WhaleBiz](https://whale.co.il/go/bio-gh) - the autonomous sales system for businesses
 
 I build **WhaleBiz**, an Israeli AI startup (formerly Whale Group): one system that attracts customers,
 answers and sells, and shows what worked.
@@ -40,9 +40,6 @@ co-founder of a catering business I grew with data-driven marketing.
 ### Certificates
 - [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/ZUSQ3HQV5UZB)
 - Data Analyst Expert - John Bryce College, Tel Aviv
-
-### Open to
-Founders of SaaS companies, mentors and investors - and businesses that want a sales system that works at night.
 
 ### Links
 [whale.co.il](https://whale.co.il) · [Blog](https://whale.co.il/blog) · [Free business check-up](https://whale.co.il/en/checkup) ·
