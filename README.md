@@ -39,7 +39,7 @@ co-founder of a catering business I grew with data-driven marketing.
 
 ### Certificates
 - [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/ZUSQ3HQV5UZB)
-- Data Analyst Expert - John Bryce College, Tel Aviv
+- [Data Analyst Expert - John Bryce, Tel Aviv (2024, 310 hours)](certificates/john-bryce-data-analyst-expert.pdf)
 
 ### Links
 [whale.co.il](https://whale.co.il) · [Blog](https://whale.co.il/blog) · [Free business check-up](https://whale.co.il/en/checkup) ·
